@@ -1,0 +1,1 @@
+Para testar é só rodar o GER.py no **Python 3**
